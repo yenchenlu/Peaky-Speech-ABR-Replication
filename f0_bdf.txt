@@ -1,0 +1,59 @@
+bin 1
+"Female Low (123Hz)"
+.{101}
+
+bin 2
+"Female Mid (150Hz)"
+.{102}
+
+bin 3
+"Female High (183Hz)"
+.{103}
+
+bin 4
+"Male Low (123Hz)"
+.{104}
+
+bin 5
+"Male Mid (150Hz)"
+.{105}
+
+bin 6
+"Male High (183Hz)"
+.{106}
+
+bin 7
+"Clicks Low (123Hz)"
+.{107}
+
+bin 8
+"Clicks Mid (150Hz)"
+.{108}
+
+bin 9
+"Clicks High (183Hz)"
+.{109}
+
+bin 10
+"Main Effect: All Female"
+.{101; 102; 103}
+
+bin 11
+"Main Effect: All Male"
+.{104; 105; 106}
+
+bin 12
+"Main Effect: All Clicks"
+.{107; 108; 109}
+
+bin 13
+"Main Effect: All Low Freq (123Hz)"
+.{101; 104; 107}
+
+bin 14
+"Main Effect: All Mid Freq (150Hz)"
+.{102; 105; 108}
+
+bin 15
+"Main Effect: All High Freq (183Hz)"
+.{103; 106; 109}
